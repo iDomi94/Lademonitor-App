@@ -16677,6 +16677,329 @@
           }
         }
       }
+    },
+    "Über die Zeit" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über die Zeit"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Over time"
+          }
+        }
+      }
+    },
+    "Über den Akkustand" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Über den Akkustand"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Over battery level"
+          }
+        }
+      }
+    },
+    "Ladekurve" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ladekurve"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charging curve"
+          }
+        }
+      }
+    },
+    "Spitze %.1f kW" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spitze %.1f kW"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Peak %.1f kW"
+          }
+        }
+      }
+    },
+    "Ø %.1f kW" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ø %.1f kW"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Avg %.1f kW"
+          }
+        }
+      }
+    },
+    "%lld Messpunkte aus %@" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld Messpunkte aus %@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld data points from %@"
+          }
+        }
+      }
+    },
+    "Für diese Ansicht fehlen Messpunkte mit Leistung und Akkustand." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Für diese Ansicht fehlen Messpunkte mit Leistung und Akkustand."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "This view needs data points with both power and battery level."
+          }
+        }
+      }
+    },
+    "Nur wenige Messpunkte: die Quelle meldet den Stand nur alle paar Minuten. Zwischen den Punkten ist die Linie geraten, die echte Spitze kann höher liegen." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nur wenige Messpunkte: die Quelle meldet den Stand nur alle paar Minuten. Zwischen den Punkten ist die Linie geraten, die echte Spitze kann höher liegen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Only a few data points: the source reports only every few minutes. Between the points the line is a guess, the real peak may be higher."
+          }
+        }
+      }
+    },
+    "Minuten seit Beginn" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minuten seit Beginn"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Minutes since start"
+          }
+        }
+      }
+    },
+    "Ladeleistung und Akkustand über die Zeit" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ladeleistung und Akkustand über die Zeit"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charging power and battery level over time"
+          }
+        }
+      }
+    },
+    "Ladeleistung über dem Akkustand" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ladeleistung über dem Akkustand"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charging power over battery level"
+          }
+        }
+      }
+    },
+    "Ladekurve nach Akkustand" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ladekurve nach Akkustand"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charging curve by battery level"
+          }
+        }
+      }
+    },
+    "Noch keine Ladung mit Ladekurve. Ladekurven kommen aus Home Assistant (Sensor „Ladeleistung“ im Blueprint) oder aus den automatischen Abrufen des Servers." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch keine Ladung mit Ladekurve. Ladekurven kommen aus Home Assistant (Sensor „Ladeleistung“ im Blueprint) oder aus den automatischen Abrufen des Servers."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No charge with a charging curve yet. Curves come from Home Assistant (\"Charging power\" sensor in the blueprint) or from the server's automatic polling."
+          }
+        }
+      }
+    },
+    "je Ladung und Prozent" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "je Ladung und Prozent"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "per charge and percent"
+          }
+        }
+      }
+    },
+    "Mittel je %lld %%" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mittel je %lld %%"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mean per %lld %%"
+          }
+        }
+      }
+    },
+    "Jede Ladung zählt je Stufe einmal. So sieht man, ab welchem Akkustand das Fahrzeug die Leistung drosselt. Der Zeitraumfilter wirkt hier nicht." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jede Ladung zählt je Stufe einmal. So sieht man, ab welchem Akkustand das Fahrzeug die Leistung drosselt. Der Zeitraumfilter wirkt hier nicht."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Each charge counts once per step. This shows from which battery level the car throttles its power. The date filter does not apply here."
+          }
+        }
+      }
+    },
+    "%@ · %lld Ladungen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %lld Ladungen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ · %lld charges"
+          }
+        }
+      }
+    },
+    "Noch zu wenige Ladungen für die Linie: eine Stufe erscheint ab %lld Ladungen mit Messpunkten darin." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noch zu wenige Ladungen für die Linie: eine Stufe erscheint ab %lld Ladungen mit Messpunkten darin."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Too few charges for the line yet: a step appears once %lld charges have data points in it."
+          }
+        }
+      }
+    },
+    "Ladeleistung über dem Akkustand, Punkte je Ladung und Mittel je 5 %" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ladeleistung über dem Akkustand, Punkte je Ladung und Mittel je 5 %"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Charging power over battery level, points per charge and mean per 5 %"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

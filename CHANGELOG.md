@@ -14,8 +14,17 @@ nach TestFlight.
   Filter für Zeitraum (letzte 12 Monate oder alles), AC/DC und Fahrzeug,
   darunter die drei häufigsten Zeiten. Importierte Ladevorgänge ohne Uhrzeit
   zählen nicht mit und werden genannt.
-- Wird auf dem Gerät gerechnet, funktioniert also auch im Local-Only-Modus
-  und braucht keinen neueren Server.
+- Das Tool wird auf dem Gerät gerechnet, funktioniert also auch im
+  Local-Only-Modus und braucht keinen neueren Server.
+- Ladekurve (Server-Modus, ab Server 0.60.0): in der Detailansicht eines
+  Ladevorgangs steht die Ladeleistung, umschaltbar „Über die Zeit“ (mit dem
+  Akkustand als zweiter Linie) oder „Über den Akkustand“. Dazu Spitze, Ø und
+  woher die Messpunkte stammen (Home Assistant, MyŠkoda, VW-Datenportal,
+  Renault).
+- Dashboard: neuer Abschnitt „Ladekurve nach Akkustand“, DC und AC getrennt.
+  Jeder Punkt ist eine Ladung bei einem Prozent Akkustand, die Linie das
+  Mittel je 5 %. Daran sieht man, ab welchem Akkustand das Auto drosselt.
+  Auf einem älteren Server steht dort „Benötigt Server 0.60.0 oder neuer“.
 
 ## 1.23.1
 
