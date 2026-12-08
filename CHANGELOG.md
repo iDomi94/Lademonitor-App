@@ -7,6 +7,16 @@ bis zur nächsten `## `-Überschrift wird übernommen – höchstens 4000 Zeiche
 Fehlt der Abschnitt, gehen stattdessen die Commit-Titel seit dem letzten Tag
 nach TestFlight.
 
+## 1.24.0
+
+- Neues Tool „Wann du lädst“: ein Raster aus Wochentag und Uhrzeit zeigt,
+  wann du meistens mit dem Laden anfängst. Je dunkler ein Feld, desto öfter.
+  Filter für Zeitraum (letzte 12 Monate oder alles), AC/DC und Fahrzeug,
+  darunter die drei häufigsten Zeiten. Importierte Ladevorgänge ohne Uhrzeit
+  zählen nicht mit und werden genannt.
+- Wird auf dem Gerät gerechnet, funktioniert also auch im Local-Only-Modus
+  und braucht keinen neueren Server.
+
 ## 1.23.1
 
 - Gesamtkosten: Gutschriften wie die THG-Quote wachsen jetzt von einer

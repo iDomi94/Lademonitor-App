@@ -74,6 +74,9 @@ wechseln, lokale Daten können dabei zu einem Server hochgeladen werden.
   Verbrenner (Euro und CO₂), Rekorde und Verteilung. Rechnet auf dem Gerät, auch
   im Local-Only-Modus. Das Vergleichsfahrzeug dafür steht in den Einstellungen
   und wird ab Lademonitor-Server 0.36.0 synchronisiert
+- Tool **Wann du lädst**: Ladebeginne als Raster aus Wochentag und Uhrzeit,
+  filterbar nach Zeitraum, AC/DC und Fahrzeug. Rechnet auf dem Gerät, auch im
+  Local-Only-Modus
 - Kurzbefehle für Siri, Spotlight und die Kurzbefehle-App: „Ladevorgang in
   Lademonitor erfassen“ (fragt nur kWh und Preis, speichert sofort – auch bei
   gesperrtem iPhone – und öffnet danach das Formular zum Prüfen), „Was hat

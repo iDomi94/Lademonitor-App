@@ -75,6 +75,9 @@ Public beta access via TestFlight:
   combustion car (euros and CO₂), records and distribution. Calculated on the
   device, also in local-only mode. The comparison vehicle lives in the settings
   and syncs with Lademonitor-Server 0.36.0 or newer
+- **When you charge** tool: charging starts as a grid of weekday and hour,
+  filterable by period, AC/DC and vehicle. Calculated on the device, also in
+  local-only mode
 - Shortcuts for Siri, Spotlight and the Shortcuts app: "Log a charging session
   in Lademonitor" (asks only for kWh and price, saves right away – even while
   the iPhone is locked – then opens the form for review), "What did charging
