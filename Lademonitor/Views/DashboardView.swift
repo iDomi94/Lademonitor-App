@@ -6,6 +6,9 @@ struct DashboardView: View {
     @State private var stats: StatsSummary?
     /// Nur im Server-Modus gefuellt - siehe TemperatureSection.
     @State private var temperature: TemperatureStats?
+    /// Leistung ueber dem Akkustand (Server ab 0.60.0), nur im Server-Modus.
+    @State private var curveProfile: ChargingCurveProfile?
+    @State private var curveProfileHint: String?
     /// Nur bald faellige und ueberfaellige Erinnerungen, aller Fahrzeuge und
     /// bewusst ohne Zeitraumfilter.
     @State private var dueReminders: [ReminderItem] = []
@@ -210,6 +213,14 @@ struct DashboardView: View {
                             TemperatureSection(stats: temperature)
                                 .padding(.bottom, 24)
                         }
+
+                        // Ladekurve nach Akkustand - wie die Temperatur nur im
+                        // Server-Modus, die Kurven liegen nicht im lokalen Spiegel.
+                        if curveProfile != nil || curveProfileHint != nil {
+                            ChargingCurveProfileSection(profile: curveProfile,
+                                                        unavailableHint: curveProfileHint)
+                                .padding(.bottom, 24)
+                        }
                     }
                 } else if isLoading {
                     ProgressView("Lade Statistiken…")
@@ -255,6 +266,7 @@ struct DashboardView: View {
             loadDueReminders()
             activeCharging = await ActiveChargingLoader.load()
             await loadTemperature()
+            await loadCurveProfile()
         } catch {
             // Fehlgeschlagener Refresh soll bestehende Daten nicht verwerfen.
             if stats == nil {
@@ -277,6 +289,29 @@ struct DashboardView: View {
         }
         dueReminders = LocalReminderCalculator.items(reminders: reminders, sessions: sessions, vehicles: vehicles)
             .filter { $0.state.status == .dueSoon || $0.state.status == .overdue }
+    }
+
+    /// Ladekurve nach Akkustand nachladen - nur im Server-Modus und ab Server
+    /// 0.60.0. Auf einem aelteren Server steht der Abschnitt mit Hinweis da;
+    /// ein Fehler oder noch keine Ladung mit Kurve blendet ihn aus, damit
+    /// Nutzer ohne Kurvenquelle (Handeintraege, BMW) keinen leeren Kasten sehen.
+    private func loadCurveProfile() async {
+        guard AppSettings.shared.appMode == .server else {
+            curveProfile = nil
+            curveProfileHint = nil
+            return
+        }
+        if let hint = ServerCapabilities.shared.unavailableHint(.chargingCurve) {
+            curveProfile = nil
+            curveProfileHint = hint
+            return
+        }
+        curveProfileHint = nil
+        if let profile = try? await APIClient.shared.fetchChargingCurveProfile(), !profile.isEmpty {
+            curveProfile = profile
+        } else {
+            curveProfile = nil
+        }
     }
 
     /// Temperaturauswertung nachladen - ausschliesslich im Server-Modus.

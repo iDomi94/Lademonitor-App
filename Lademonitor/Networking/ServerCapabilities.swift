@@ -17,12 +17,15 @@ enum ServerFeature {
     /// Gutschriften (Rabatt, Gutschein) und einmalige Betraege auf eine
     /// Ladung bzw. x Monate bei den Grundgebuehren.
     case providerCredit
+    /// Ladekurve je Vorgang und Leistung ueber dem Akkustand.
+    case chargingCurve
 
     var minimumServerVersion: String {
         switch self {
         case .thgCredit: return "0.50.0"
         case .activeChargingPrice: return "0.55.0"
         case .providerCredit: return "0.56.0"
+        case .chargingCurve: return "0.60.0"
         }
     }
 }

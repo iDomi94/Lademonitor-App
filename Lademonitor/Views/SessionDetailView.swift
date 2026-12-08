@@ -28,6 +28,12 @@ struct SessionDetailView: View {
     /// wenige Fahrten mit Tempo gibt.
     @State private var breakdown: DriveBreakdownPoint?
     @State private var breakdownNormal: DriveBreakdownModel?
+    /// Ladekurve aus `GET /api/sessions/{id}/curve` (Server ab 0.60.0), nur im
+    /// Server-Modus. `nil` auch, wenn der Vorgang keine hat.
+    @State private var curve: SessionChargeCurve?
+    /// Hinweis "Benötigt Server 0.60.0 oder neuer" bei automatisch erfassten
+    /// Vorgaengen auf einem aelteren Server.
+    @State private var curveHint: String?
 
     private var vehicleName: String? { vehicles.first(where: { $0.id == session.vehicleId })?.name }
     private var providerName: String? { providers.first(where: { $0.id == session.providerId })?.name }
@@ -130,6 +136,16 @@ struct SessionDetailView: View {
                 }
             }
 
+            if let curve {
+                ChargeCurveSection(curve: curve)
+            } else if let curveHint {
+                Section("Ladekurve") {
+                    Text(curveHint)
+                        .font(.footnote)
+                        .foregroundStyle(.secondary)
+                }
+            }
+
             if session.priceTotal != nil || session.pricePerKwh != nil || session.feeShare != nil {
                 Section {
                     if let priceTotal = session.priceTotal {
@@ -179,7 +195,10 @@ struct SessionDetailView: View {
                 Section { Text(errorMessage).foregroundStyle(.red) }
             }
         }
-        .task(id: session.id) { await loadBreakdown() }
+        .task(id: session.id) {
+            await loadCurve()
+            await loadBreakdown()
+        }
         .navigationTitle("Ladevorgang")
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {
@@ -223,6 +242,18 @@ struct SessionDetailView: View {
 
     private static func signed(_ value: Double) -> String {
         String(format: "%@%.1f kWh/100km", value >= 0 ? "+" : "−", abs(value))
+    }
+
+    private func loadCurve() async {
+        guard AppSettings.shared.appMode == .server else { return }
+        let capabilities = ServerCapabilities.shared
+        guard capabilities.supports(.chargingCurve) else {
+            // Nur dort, wo eine Kurve ueberhaupt entstehen kann.
+            curveHint = session.source == .automatic ? capabilities.unavailableHint(.chargingCurve) : nil
+            return
+        }
+        curveHint = nil
+        curve = try? await APIClient.shared.fetchSessionCurve(sessionId: session.id)
     }
 
     private func loadBreakdown() async {

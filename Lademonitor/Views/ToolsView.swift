@@ -109,6 +109,14 @@ struct ToolsView: View {
                 )
             }
             .accessibilityIdentifier("tool.review")
+            NavigationLink(value: ToolRoute.heatmap) {
+                ToolLabel(
+                    title: "Wann du lädst",
+                    subtitle: "An welchen Wochentagen und zu welchen Uhrzeiten du meistens mit dem Laden anfängst",
+                    icon: "calendar.badge.clock"
+                )
+            }
+            .accessibilityIdentifier("tool.heatmap")
         }
     }
 
@@ -121,6 +129,7 @@ struct ToolsView: View {
         case .range: RangeCalculatorView()
         case .reimbursement: ReimbursementReportView()
         case .review: ReviewView()
+        case .heatmap: ChargingHeatmapView()
         }
     }
 }

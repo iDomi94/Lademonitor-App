@@ -642,6 +642,22 @@ final class APIClient {
         try await send(try makeRequest(path: "/api/stats/battery"))
     }
 
+    /// Ladekurve eines Vorgangs (Server ab 0.60.0). `nil`, wenn der Vorgang
+    /// keine hat (404) - das ist der Normalfall bei Handeintraegen und BMW.
+    func fetchSessionCurve(sessionId: String) async throws -> SessionChargeCurve? {
+        do {
+            return try await send(try makeRequest(path: "/api/sessions/\(sessionId)/curve"))
+        } catch APIError.server(let code, _) where code == 404 {
+            return nil
+        }
+    }
+
+    /// Leistung ueber dem Akkustand aus allen Ladekurven (Server ab 0.60.0).
+    func fetchChargingCurveProfile(vehicleId: String? = nil) async throws -> ChargingCurveProfile {
+        let path = "/api/stats/charging-curve" + (vehicleId.map { "?vehicle_id=\($0)" } ?? "")
+        return try await send(try makeRequest(path: path))
+    }
+
     /// Laufende Ladevorgaenge (Server ab 0.45.0). Nur im Server-Modus - siehe
     /// `ActiveCharging`.
     func fetchActiveSessions() async throws -> [ActiveCharging] {
