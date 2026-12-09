@@ -82,6 +82,10 @@ Public beta access via TestFlight:
   per session over time or over battery level; on the dashboard the curve by
   battery level from all charges as a scatter cloud with the mean per 5 %, AC
   and DC separate
+- **Data quality** tool (server mode, Lademonitor-Server 0.59.0 or newer, at
+  the top of Tools): why numbers are missing or look off, like the web page –
+  with editing, merging duplicates (with undo), discarding stuck sessions and
+  "Mark as checked"
 - Shortcuts for Siri, Spotlight and the Shortcuts app: "Log a charging session
   in Lademonitor" (asks only for kWh and price, saves right away – even while
   the iPhone is locked – then opens the form for review), "What did charging

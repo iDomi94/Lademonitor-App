@@ -17000,6 +17000,924 @@
           }
         }
       }
+    },
+    "Datenqualität" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Datenqualität"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Data quality"
+          }
+        }
+      }
+    },
+    "Warum Zahlen fehlen oder schief sein könnten: fehlender km-Stand, Tippfehler, Dubletten, hängende Vorgänge" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Warum Zahlen fehlen oder schief sein könnten: fehlender km-Stand, Tippfehler, Dubletten, hängende Vorgänge"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Why numbers are missing or look off: missing odometer, typos, duplicates, stuck charges"
+          }
+        }
+      }
+    },
+    "Die Prüfungen rechnet der Lademonitor-Server. Im Modus „Nur lokal auf diesem Gerät“ stehen sie nicht zur Verfügung." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die Prüfungen rechnet der Lademonitor-Server. Im Modus „Nur lokal auf diesem Gerät“ stehen sie nicht zur Verfügung."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The checks are calculated by the Lademonitor server. They are not available in “Only on this device” mode."
+          }
+        }
+      }
+    },
+    "Fehler" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehler"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Error"
+          }
+        }
+      }
+    },
+    "Die beiden Vorgänge zusammenführen?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die beiden Vorgänge zusammenführen?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merge the two sessions?"
+          }
+        }
+      }
+    },
+    "Zusammenführen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenführen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merge"
+          }
+        }
+      }
+    },
+    "Leere Felder des behaltenen werden aus dem anderen gefüllt, der andere wird gelöscht. Das lässt sich unten rückgängig machen." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leere Felder des behaltenen werden aus dem anderen gefüllt, der andere wird gelöscht. Das lässt sich unten rückgängig machen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Empty fields of the kept session are filled from the other one, the other one is deleted. You can undo this below."
+          }
+        }
+      }
+    },
+    "Zusammenführen rückgängig machen?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammenführen rückgängig machen?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undo the merge?"
+          }
+        }
+      }
+    },
+    "Rückgängig" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rückgängig"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Undo"
+          }
+        }
+      }
+    },
+    "Der behaltene Vorgang bekommt seine alten Werte zurück, der gelöschte wird neu angelegt." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Der behaltene Vorgang bekommt seine alten Werte zurück, der gelöschte wird neu angelegt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The kept session gets its old values back, the deleted one is created again."
+          }
+        }
+      }
+    },
+    "Den offenen Vorgang verwerfen?" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Den offenen Vorgang verwerfen?"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Discard the open session?"
+          }
+        }
+      }
+    },
+    "Steckt das Kabel wirklich noch, beginnt die Quelle beim nächsten Abruf einen neuen Vorgang." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steckt das Kabel wirklich noch, beginnt die Quelle beim nächsten Abruf einen neuen Vorgang."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "If the cable really is still plugged in, the source starts a new session on its next poll."
+          }
+        }
+      }
+    },
+    "Keine offenen Funde." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine offenen Funde."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No open findings."
+          }
+        }
+      }
+    },
+    "%1$lld wichtige Funde, %2$lld Hinweise." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld wichtige Funde, %2$lld Hinweise."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld important findings, %2$lld notes."
+          }
+        }
+      }
+    },
+    "Zeigt, warum Zahlen fehlen oder schief sein könnten. Gelesen wird nur, was schon gespeichert ist, keine Quelle wird abgefragt. „Als geprüft markieren“ blendet die aktuellen Funde aus; neue erscheinen wieder." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zeigt, warum Zahlen fehlen oder schief sein könnten. Gelesen wird nur, was schon gespeichert ist, keine Quelle wird abgefragt. „Als geprüft markieren“ blendet die aktuellen Funde aus; neue erscheinen wieder."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shows why numbers are missing or may be off. Only stored data is read, no source is polled. “Mark as checked” hides the current findings; new ones show up again."
+          }
+        }
+      }
+    },
+    "Keine Funde" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keine Funde"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No findings"
+          }
+        }
+      }
+    },
+    "%lld weitere anzeigen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld weitere anzeigen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Show %lld more"
+          }
+        }
+      }
+    },
+    "Als geprüft markieren" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Als geprüft markieren"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mark as checked"
+          }
+        }
+      }
+    },
+    "Prüfung zurücksetzen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prüfung zurücksetzen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reset check"
+          }
+        }
+      }
+    },
+    "Wichtig" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wichtig"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Important"
+          }
+        }
+      }
+    },
+    "Hinweis" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hinweis"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Note"
+          }
+        }
+      }
+    },
+    "%lld geprüft" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld geprüft"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld checked"
+          }
+        }
+      }
+    },
+    "Öffnet den Ladevorgang zum Bearbeiten" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Öffnet den Ladevorgang zum Bearbeiten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opens the session for editing"
+          }
+        }
+      }
+    },
+    "empfohlen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "empfohlen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "suggested"
+          }
+        }
+      }
+    },
+    "Diesen behalten" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diesen behalten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keep this one"
+          }
+        }
+      }
+    },
+    "%1$@: Vorgang vom %2$@ eingefügt" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: Vorgang vom %2$@ eingefügt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: merged in session from %2$@"
+          }
+        }
+      }
+    },
+    "Zusammengeführt" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zusammengeführt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Merged"
+          }
+        }
+      }
+    },
+    "Die letzten zehn Zusammenführungen über diese Seite oder die Web-Oberfläche." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Die letzten zehn Zusammenführungen über diese Seite oder die Web-Oberfläche."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "The last ten merges from this page or the web interface."
+          }
+        }
+      }
+    },
+    "(geschätzt)" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(geschätzt)"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "(estimated)"
+          }
+        }
+      }
+    },
+    "zu prüfen" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "zu prüfen"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "to review"
+          }
+        }
+      }
+    },
+    "automatisch" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "automatisch"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "automatic"
+          }
+        }
+      }
+    },
+    "Verbrauch fehlt" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verbrauch fehlt"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Consumption missing"
+          }
+        }
+      }
+    },
+    "Unplausible Werte" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Unplausible Werte"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Implausible values"
+          }
+        }
+      }
+    },
+    "Mögliche Dubletten" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mögliche Dubletten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Possible duplicates"
+          }
+        }
+      }
+    },
+    "Hängende Vorgänge" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hängende Vorgänge"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stuck sessions"
+          }
+        }
+      }
+    },
+    "Fehlende Stammdaten" : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fehlende Stammdaten"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Missing master data"
+          }
+        }
+      }
+    },
+    "Diese Vorgänge haben keinen Verbrauch oder verhindern ihn beim nächsten Vorgang. Der Verbrauch braucht den km-Stand bei diesem und beim vorherigen Vorgang sowie die geladenen kWh." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Vorgänge haben keinen Verbrauch oder verhindern ihn beim nächsten Vorgang. Der Verbrauch braucht den km-Stand bei diesem und beim vorherigen Vorgang sowie die geladenen kWh."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "These sessions have no consumption or prevent it for the next session. Consumption needs the odometer at this and the previous session plus the charged kWh."
+          }
+        }
+      }
+    },
+    "Werte, hinter denen oft ein Tippfehler steckt: SoC am Ende niedriger als am Anfang, Verbrauch unter 8 oder über 40 kWh/100 km, Preis über 1,50 €/kWh." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Werte, hinter denen oft ein Tippfehler steckt: SoC am Ende niedriger als am Anfang, Verbrauch unter 8 oder über 40 kWh/100 km, Preis über 1,50 €/kWh."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Values that often hide a typo: SoC lower at the end than at the start, consumption below 8 or above 40 kWh/100 km, price above €1.50/kWh."
+          }
+        }
+      }
+    },
+    "Zwei Vorgänge desselben Fahrzeugs, deren Ladezeiten sich überschneiden (ohne Endzeit: Beginn höchstens 3 Stunden auseinander). Beim Zusammenführen werden leere Felder des behaltenen Vorgangs aus dem anderen gefüllt." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zwei Vorgänge desselben Fahrzeugs, deren Ladezeiten sich überschneiden (ohne Endzeit: Beginn höchstens 3 Stunden auseinander). Beim Zusammenführen werden leere Felder des behaltenen Vorgangs aus dem anderen gefüllt."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Two sessions of the same vehicle whose charging times overlap (without an end time: starts at most 3 hours apart). Merging fills empty fields of the kept session from the other one."
+          }
+        }
+      }
+    },
+    "Eine Quelle meint seit über 48 Stunden, das Kabel stecke, oder die Quelle ist abgeschaltet und hält noch einen offenen Vorgang. Verwerfen löscht nur den gemerkten Zwischenstand, keinen Ladevorgang." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eine Quelle meint seit über 48 Stunden, das Kabel stecke, oder die Quelle ist abgeschaltet und hält noch einen offenen Vorgang. Verwerfen löscht nur den gemerkten Zwischenstand, keinen Ladevorgang."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "A source has thought the cable is plugged in for more than 48 hours, or the source is switched off and still holds an open session. Discarding only deletes the remembered intermediate state, not a charging session."
+          }
+        }
+      }
+    },
+    "Ohne Akkukapazität fehlen kWh-Schätzung, Ladeverluste und Reichweite. Ohne Anbieter fehlen Preisvorschlag, Zuhause/Unterwegs und Grundgebühren." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Akkukapazität fehlen kWh-Schätzung, Ladeverluste und Reichweite. Ohne Anbieter fehlen Preisvorschlag, Zuhause/Unterwegs und Grundgebühren."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Without battery capacity, kWh estimates, charging losses and range are missing. Without a provider, price suggestions, home/on the road and base fees are missing."
+          }
+        }
+      }
+    },
+    "%@, %@: kein km-Stand." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: kein km-Stand."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: no odometer reading."
+          }
+        }
+      }
+    },
+    "%@, %@: km-Stand %@ ist kleiner als beim Vorgang davor (%@)." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: km-Stand %3$@ ist kleiner als beim Vorgang davor (%4$@)."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: odometer %3$@ is lower than at the previous session (%4$@)."
+          }
+        }
+      }
+    },
+    "%@, %@: keine geladenen kWh." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: keine geladenen kWh."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: no charged kWh."
+          }
+        }
+      }
+    },
+    "%@, %@: SoC von %@ %% auf %@ %% gesunken." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: SoC von %3$@ %% auf %4$@ %% gesunken."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: SoC dropped from %3$@ %% to %4$@ %%."
+          }
+        }
+      }
+    },
+    "%@, %@: Verbrauch nur %@ kWh/100 km." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: Verbrauch nur %3$@ kWh/100 km."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: consumption only %3$@ kWh/100 km."
+          }
+        }
+      }
+    },
+    "%@, %@: Verbrauch %@ kWh/100 km." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: Verbrauch %3$@ kWh/100 km."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: consumption %3$@ kWh/100 km."
+          }
+        }
+      }
+    },
+    "%@, %@: Preis %@ €/kWh." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: Preis %3$@ €/kWh."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: price %3$@ €/kWh."
+          }
+        }
+      }
+    },
+    "%@: zwei Vorgänge zur selben Zeit." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: zwei Vorgänge zur selben Zeit."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: two sessions at the same time."
+          }
+        }
+      }
+    },
+    "%@: %@ hält seit %@ einen offenen Vorgang (letzter Bericht %@)." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@ hält seit %3$@ einen offenen Vorgang (letzter Bericht %4$@)."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@ has held an open session since %3$@ (last report %4$@)."
+          }
+        }
+      }
+    },
+    "%@: %@ ist abgeschaltet, hält aber noch einen offenen Vorgang seit %@." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@ ist abgeschaltet, hält aber noch einen offenen Vorgang seit %3$@."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: %2$@ is switched off but still holds an open session since %3$@."
+          }
+        }
+      }
+    },
+    "%@: Startmeldung aus Home Assistant vom %@, das Ende kam nie an (letzte Meldung %@)." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: Startmeldung aus Home Assistant vom %2$@, das Ende kam nie an (letzte Meldung %3$@)."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@: start report from Home Assistant on %2$@, the end never arrived (last report %3$@)."
+          }
+        }
+      }
+    },
+    "%@: keine Akkukapazität eingetragen." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: keine Akkukapazität eingetragen."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@: no battery capacity set."
+          }
+        }
+      }
+    },
+    "%@, %@: kein Anbieter." : {
+      "extractionState" : "manual",
+      "localizations" : {
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: kein Anbieter."
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$@, %2$@: no provider."
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

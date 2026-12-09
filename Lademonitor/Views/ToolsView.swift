@@ -6,6 +6,7 @@ import SwiftUI
 struct ToolsView: View {
     @ObservedObject private var settings = AppSettings.shared
     @ObservedObject private var navigation = AppNavigation.shared
+    @ObservedObject private var capabilities = ServerCapabilities.shared
 
     /// Zugeklappt (compact) ein NavigationStack wie bisher, aufgeklappt
     /// (iPhone Duo innen, iPad) eine Seitenleiste mit dem Tool daneben - auf
@@ -60,6 +61,29 @@ struct ToolsView: View {
     @ViewBuilder
     private var toolRows: some View {
         Section {
+            // Ganz oben (Wunsch des Nutzers 09.12.2026). Nur im Server-Modus -
+            // die Pruefungen rechnet allein der Server (data_quality.py). Auf
+            // einem aelteren Server sichtbar, aber gesperrt.
+            if settings.appMode == .server {
+                if let hint = capabilities.unavailableHint(.dataQuality) {
+                    ToolLabel(
+                        title: "Datenqualität",
+                        subtitle: LocalizedStringKey(hint),
+                        icon: "checkmark.seal"
+                    )
+                    .foregroundStyle(.secondary)
+                    .accessibilityIdentifier("tool.dataQuality")
+                } else {
+                    NavigationLink(value: ToolRoute.dataQuality) {
+                        ToolLabel(
+                            title: "Datenqualität",
+                            subtitle: "Warum Zahlen fehlen oder schief sein könnten: fehlender km-Stand, Tippfehler, Dubletten, hängende Vorgänge",
+                            icon: "checkmark.seal"
+                        )
+                    }
+                    .accessibilityIdentifier("tool.dataQuality")
+                }
+            }
             NavigationLink(value: ToolRoute.tariff) {
                 ToolLabel(
                     title: "Lohnt sich der Tarif?",
@@ -123,6 +147,7 @@ struct ToolsView: View {
     @ViewBuilder
     private func destination(_ route: ToolRoute) -> some View {
         switch route {
+        case .dataQuality: DataQualityView()
         case .tariff: TariffCalculatorView()
         case .combustion: CombustionComparisonView()
         case .battery: BatteryHealthView()

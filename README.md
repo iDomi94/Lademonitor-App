@@ -80,6 +80,10 @@ wechseln, lokale Daten können dabei zu einem Server hochgeladen werden.
 - **Ladekurve** (Server-Modus, ab Lademonitor-Server 0.60.0): Ladeleistung je
   Vorgang über die Zeit oder über den Akkustand, im Dashboard die Kurve nach
   Akkustand aus allen Ladungen als Punktwolke mit Mittel je 5 %, AC/DC getrennt
+- Tool **Datenqualität** (Server-Modus, ab Lademonitor-Server 0.59.0, ganz
+  oben in Tools): warum Zahlen fehlen oder schief sein könnten, wie die
+  Web-Seite – mit Bearbeiten, Dubletten zusammenführen (samt Rückgängig),
+  hängende Vorgänge verwerfen und „Als geprüft markieren“
 - Kurzbefehle für Siri, Spotlight und die Kurzbefehle-App: „Ladevorgang in
   Lademonitor erfassen“ (fragt nur kWh und Preis, speichert sofort – auch bei
   gesperrtem iPhone – und öffnet danach das Formular zum Prüfen), „Was hat
