@@ -658,6 +658,41 @@ final class APIClient {
         return try await send(try makeRequest(path: path))
     }
 
+    // MARK: - Datenqualitaet (Server ab 0.59.0)
+
+    func fetchDataQuality() async throws -> DataQualityReport {
+        try await send(try makeRequest(path: "/api/data-quality"))
+    }
+
+    /// "Als geprüft markieren": merkt sich die aktuellen Funde einer Pruefung.
+    func markDataQualityReviewed(check: String) async throws {
+        try await sendNoContent(try makeRequest(path: "/api/data-quality/\(check)/review", method: "POST"))
+    }
+
+    /// Hebt "geprüft" fuer eine Pruefung wieder auf.
+    func unmarkDataQualityReviewed(check: String) async throws {
+        try await sendNoContent(try makeRequest(path: "/api/data-quality/\(check)/review", method: "DELETE"))
+    }
+
+    /// Fuehrt zwei Vorgaenge zusammen; `dropId` wird auf dem Server geloescht
+    /// (Grabstein, der naechste Sync raeumt ihn auch lokal weg).
+    func mergeDuplicateSessions(keepId: String, dropId: String) async throws {
+        struct Body: Encodable { let keep_id: String; let drop_id: String }
+        let body = try encodeBody(Body(keep_id: keepId, drop_id: dropId))
+        try await sendNoContent(try makeRequest(path: "/api/data-quality/merge", method: "POST", body: body))
+    }
+
+    func undoDataQualityMerge(id: String) async throws {
+        try await sendNoContent(try makeRequest(path: "/api/data-quality/merge/\(id)/undo", method: "POST"))
+    }
+
+    /// Verwirft den offenen Vorgang einer Quelle bzw. die HA-Startmeldung.
+    func discardOpenSession(source: String, vehicleId: String) async throws {
+        struct Body: Encodable { let source: String; let vehicle_id: String }
+        let body = try encodeBody(Body(source: source, vehicle_id: vehicleId))
+        try await sendNoContent(try makeRequest(path: "/api/data-quality/discard-open", method: "POST", body: body))
+    }
+
     /// Laufende Ladevorgaenge (Server ab 0.45.0). Nur im Server-Modus - siehe
     /// `ActiveCharging`.
     func fetchActiveSessions() async throws -> [ActiveCharging] {

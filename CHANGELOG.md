@@ -7,6 +7,19 @@ bis zur nächsten `## `-Überschrift wird übernommen – höchstens 4000 Zeiche
 Fehlt der Abschnitt, gehen stattdessen die Commit-Titel seit dem letzten Tag
 nach TestFlight.
 
+## 1.25.0
+
+- Neues Tool „Datenqualität“ ganz oben in Tools (Server-Modus, ab Server
+  0.59.0): zeigt wie die Web-Seite, warum Zahlen fehlen oder schief sein
+  könnten – fehlender oder rückwärts laufender km-Stand, fehlende kWh,
+  unplausible Werte (SoC gesunken, Verbrauch unter 8 oder über 40 kWh/100 km,
+  Preis über 1,50 €/kWh), mögliche Dubletten, hängende offene Vorgänge der
+  Quellen und fehlende Stammdaten.
+- Ein Tipp auf einen Fund öffnet den Ladevorgang zum Bearbeiten. Dubletten
+  lassen sich zusammenführen („Diesen behalten“, mit Rückgängig), hängende
+  Vorgänge verwerfen, jede Prüfung als geprüft markieren.
+- Auf einem älteren Server steht dort „Benötigt Server 0.59.0 oder neuer“.
+
 ## 1.24.0
 
 - Neues Tool „Wann du lädst“: ein Raster aus Wochentag und Uhrzeit zeigt,

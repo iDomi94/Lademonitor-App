@@ -19,6 +19,8 @@ enum ServerFeature {
     case providerCredit
     /// Ladekurve je Vorgang und Leistung ueber dem Akkustand.
     case chargingCurve
+    /// Datenqualitaet (Pruefungen und Reparaturen).
+    case dataQuality
 
     var minimumServerVersion: String {
         switch self {
@@ -26,6 +28,7 @@ enum ServerFeature {
         case .activeChargingPrice: return "0.55.0"
         case .providerCredit: return "0.56.0"
         case .chargingCurve: return "0.60.0"
+        case .dataQuality: return "0.59.0"
         }
     }
 }
